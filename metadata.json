@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma de Cursos Online",
+  "description": "Landing page de venta de cursos en línea de alta conversión inspired por Coderhouse, con simulador de metodología interactiva, tutor IA y creador de talleres personalizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
